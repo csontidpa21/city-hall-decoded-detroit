@@ -26,3 +26,8 @@ Select Opening a storefront. Show the eLAPS/City of Detroit sources and check of
 
 ## Build Day starter reference
 The event QR links to https://github.com/lakshyaag-tavily/tavily-hackathon-starter. This project is an independent Node.js implementation using the same Claude and Tavily API key names. No upstream source or credentials are bundled.
+
+
+## Demo video
+
+[Watch the 27-second guided walkthrough](https://drive.google.com/file/d/1YrMa4f80KMaWVCZiV0ywscLsn002q_uh/view?usp=drive_link). It shows the curated permit checklist, not a live API run.
